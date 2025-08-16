@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Toddler MultiLingo</title>
+  <!-- iOS full-screen web app look & feel -->
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>Toddler MultiLingo .. Let's learn some words!</h1>
+      <div class="voice-status" id="voiceStatus">Stemmen laden…</div>
+    </header>
+
+    <main>
+      <button class="nav prev" id="prevBtn" aria-label="Vorige">◀</button>
+
+      <section class="card">
+        <div class="faces">
+          <img id="mamaBtn" class="face" src="assets/mama.png" alt="Mama (RU)" title="Mama – klik voor Russisch"/>
+          <img id="schoolBtn" class="face" src="assets/school.png" alt="School (FR)" title="School – klik voor Frans"/>
+          <img id="papaBtn" class="face" src="assets/papa.png" alt="Papa (NL)" title="Papa – klik voor Nederlands"/>
+        </div>
+
+        <div class="picture">
+          <img id="itemImg" alt="plaatje"/>
+        </div>
+
+        <div class="labels">
+          <div class="label nl" id="labelNl"></div>
+          <div class="label ru" id="labelRu"></div>
+          <div class="label fr" id="labelFr"></div>
+        </div>
+      </section>
+
+      <button class="nav next" id="nextBtn" aria-label="Volgende">▶</button>
+    </main>
+
+    <footer>
+      <div class="controls">
+        <label>
+          NL-stem:
+          <select id="nlVoiceSelect"></select>
+        </label>
+        <label>
+          RU-stem:
+          <select id="ruVoiceSelect"></select>
+        </label>
+        <label>
+          FR-stem:
+          <select id="frVoiceSelect"></select>
+        </label>
+        <button id="testVoicesBtn">Test stemmen</button>
+      </div>
+      <p class="hint">Tip: kies hier een Nederlands- en een Russischtalige stem. Klik op Mama voor RU en op Papa voor NL.</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
